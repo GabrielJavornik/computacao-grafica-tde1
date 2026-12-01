@@ -1,4 +1,4 @@
-# TDE1 - Exercício 1: Boneco de neve e árvores
+# TDE1 — Boneco de neve e árvores
 
 Projeto independente baseado no `BaseAppOGL.rar` disponibilizado pelo professor Daniel Menin Tortelli. O código da atividade está em `Scenes/Scene1/`.
 

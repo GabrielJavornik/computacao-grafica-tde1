@@ -1,4 +1,4 @@
-# TDE3 — Casa com texturas
+# Exercício 3 — Casa com texturas
 
 Projeto independente baseado no `BaseAppOGL.rar` disponibilizado pelo professor Daniel Menin Tortelli, na versão do Drive consultada em 23/09/2026. O código da atividade está em `Scenes/Scene3/`.
 

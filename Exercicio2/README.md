@@ -1,4 +1,4 @@
-# TDE2 — Empilhamento de cubos
+# Exercício 2 — Empilhamento de cubos
 
 Projeto independente baseado no `BaseAppOGL.rar` disponibilizado pelo professor Daniel Menin Tortelli, na versão do Drive consultada em 23/09/2026. O código da atividade está em `Scenes/Scene2/`.
 
